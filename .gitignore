@@ -1,0 +1,5 @@
+**/target/
+xray
+xray.exe
+data.json
+config.json
